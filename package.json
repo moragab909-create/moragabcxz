@@ -1,0 +1,12 @@
+{
+  "name": "moragab-ai-business",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MORAGAB AI BUSINESS - Global Digital Commerce",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
